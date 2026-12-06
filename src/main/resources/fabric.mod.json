@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "stalkerhud",
+  "version": "${version}",
+  "name": "Stalker HUD",
+  "description": "HUD у стилі S.T.A.L.K.E.R.: червоне здоров'я, синя броня, кругла мінікарта (Xaero's), зброя та патрони.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.stalkerhud.StalkerHudClient"] },
+  "mixins": ["stalkerhud.mixins.json"],
+  "depends": { "fabricloader": ">=0.15.0", "minecraft": "1.20.1", "fabric-api": "*" },
+  "recommends": { "xaerominimap": "*" }
+}
